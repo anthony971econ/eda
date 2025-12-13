@@ -78,20 +78,20 @@ forecast = analyzer.forecast(steps=12)
 ```text
 multivariate_ts_analyzer/
 │
-├── multivariate_ts_analyzer.py    # Основной скрипт
-├── README.md                      # Документация (этот файл)
-├── requirements.txt               # Зависимости (создать из установленных пакетов)
+├── multivariate_ts_analyzer.ipynb    # Основной скрипт
+├── README.md                         # Документация (этот файл)
 │
-├── generated_macro_data.csv       # Пример сгенерированных данных
-├── var_forecasts.csv             # Прогнозы модели VAR
-├── var_generated_data.csv        # Данные VAR процесса
-├── analysis_report.txt           # Полный отчет анализа
+├── generated_macro_data.csv          # Пример сгенерированных данных
+├── var_forecasts.csv                 # Прогнозы модели VAR
+├── var_generated_data.csv            # Данные VAR процесса
+├── analysis_report.txt               # Полный отчет анализа
 │
-└── images/                       # Автоматически создаваемые графики
+└── images/                           # Автоматически создаваемые графики
     ├── time_series_plots.png
     ├── forecast_plots.png
     ├── cointegration_analysis.png
     └── correlation_causality_matrix.png
+    └── correlation_matrix.png
 ```
 ## 🔧 Ключевые классы и методы
 1. `MultivariateTimeSeriesAnalyzer`
