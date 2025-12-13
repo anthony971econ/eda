@@ -95,6 +95,7 @@ multivariate_ts_analyzer/
 ```
 ## 🔧 Ключевые классы и методы
 1. `MultivariateTimeSeriesAnalyzer`
+
 Основной класс для анализа временных рядов.
 
 Основные методы:
@@ -111,6 +112,7 @@ multivariate_ts_analyzer/
 |`calculate_variance_decomposition()`	|Декомпозиция дисперсии	|dict с результатами|
 
 2. `SyntheticMacroDataGenerator`
+
 Класс для генерации синтетических данных с различными свойствами.
 
 Методы генерации:
@@ -238,14 +240,14 @@ var_with_breaks = generator.add_structural_breaks(var_data, n_breaks=3)
 ## 📊 Выходные файлы
 Скрипт автоматически создает следующие файлы:
 
-Данные:
+### Данные:
 1. `generated_macro_data.csv` - сгенерированные временные ряды
 
 2. `var_forecasts.csv` - прогнозы на будущие периоды
 
 3. `var_generated_data.csv` - данные VAR процесса
 
-Отчеты:
+### Отчеты:
 4. `analysis_report.txt` - полный текстовый отчет
 
 Статистика данных
@@ -254,7 +256,7 @@ var_with_breaks = generator.add_structural_breaks(var_data, n_breaks=3)
 
 Рекомендации по моделированию
 
-Графики:
+### Графики:
 5. `time_series_plots.png` - графики всех временных рядов
 
 6. `forecast_plots.png` - прогнозы с историческими данными
